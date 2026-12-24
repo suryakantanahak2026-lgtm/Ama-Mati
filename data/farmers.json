@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Ravi Kumar",
+    "location": "Anantapur, Andhra Pradesh",
+    "practice": "Natural farming",
+    "products": "Foxtail millet, little millet, cowpea",
+    "story": "Third-generation dryland farmer working with rain-fed millets."
+  },
+  {
+    "name": "Lakshmi Devi",
+    "location": "Nellore, Andhra Pradesh",
+    "practice": "Organic",
+    "products": "Sona Masuri rice, black gram",
+    "story": "Runs a women's collective growing traditional rice varieties."
+  },
+  {
+    "name": "Shankar Patil",
+    "location": "Gulbarga, Karnataka",
+    "practice": "Traditional",
+    "products": "Toor dal, jowar, sunflower",
+    "story": "Grows pulses using indigenous seeds and crop rotation."
+  }
+]
