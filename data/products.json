@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Foxtail Millet",
+    "category": "Millets and Traditional Grains",
+    "region": "Anantapur, Andhra Pradesh",
+    "farmer": "Ravi Kumar",
+    "description": "Naturally grown, rain-fed foxtail millet.",
+    "available": true
+  },
+  {
+    "name": "Sona Masuri Rice",
+    "category": "Rice and Cereals",
+    "region": "Nellore, Andhra Pradesh",
+    "farmer": "Lakshmi Devi",
+    "description": "Traditional variety, chemical-free cultivation.",
+    "available": true
+  },
+  {
+    "name": "Toor Dal",
+    "category": "Pulses and Legumes",
+    "region": "Gulbarga, Karnataka",
+    "farmer": "Shankar Patil",
+    "description": "Sun-dried, hand-cleaned pigeon pea.",
+    "available": true
+  },
+  {
+    "name": "Wild Forest Honey",
+    "category": "Honey and Natural Products",
+    "region": "Wayanad, Kerala",
+    "farmer": "Joseph Mathew",
+    "description": "Raw honey collected from forest edges.",
+    "available": true
+  }
+]
